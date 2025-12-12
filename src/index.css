@@ -1,0 +1,26 @@
+:root {
+  --sidebar-width: 350px;
+  --primary-color: #3b82f6;
+  --bg-color: #ffffff;
+  --text-color: #1e293b;
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Leaflet marker fix */
+.leaflet-div-icon {
+  background: transparent;
+  border: none;
+}
